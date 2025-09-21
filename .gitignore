@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+*.log
+.DS_Store
+.ipynb_checkpoints
+.vscode
+./src/__pycache__/
+./src/Few-Shot-Intent-Detection/
